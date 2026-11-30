@@ -1,74 +1,92 @@
-# Double Well Potential with Path Integral MCMC
+# Double-Well Potential with Path-Integral Monte Carlo
 
-PHYS 142/242 (UCSD) final project, Problem 1.
+PHYS 142/242 final project by Dylan Dahlke, Heriberto Lopez, Ryan Moore, and Ken Nguyen.
 
-This repository samples imaginary-time paths of a quantum particle in the double well
+This repository studies a one-dimensional quantum particle in the symmetric double well
 
-$$V(x) = \alpha x^4 - 2x^2 + \frac{1}{\alpha}, \qquad \alpha = 0.4,\quad m = \hbar = 1,$$
+$$
+V(x)=\alpha x^4-2x^2+\frac{1}{\alpha},\qquad
+\alpha=0.4,\qquad m=\hbar=k_B=1.
+$$
 
-with Markov chain Monte Carlo. From the paths alone it recovers the ground-state energy $E_0$, the tunneling gap $\Delta E = E_1 - E_0$, and the position distribution. All results are checked against the eigenstates of the discretized Hamiltonian, the method used in Assignment 2.
+Closed imaginary-time paths are sampled with Metropolis Monte Carlo. The saved notebook addresses the three project tasks: the low-temperature energy and position density, the tunneling gap from an imaginary-time correlation function, and finite-temperature behavior. Independent finite-difference eigenstates provide benchmarks; they are not inputs to the sampler.
 
-All of the work is in a single notebook, [`double_well_mcmc.ipynb`](double_well_mcmc.ipynb), saved with its outputs and figures so it can be read on GitHub without running it.
-
-## Contents
+## Repository contents
 
 | File | Purpose |
 |---|---|
-| `double_well_mcmc.ipynb` | Sampler, error analysis, and Problems A, B, and C with figures and discussion |
-| `requirements.txt` | Python packages needed to run the notebook |
-| `README.md` | This file |
+| [`double_well_mcmc.ipynb`](double_well_mcmc.ipynb) | Complete implementation, saved production outputs, figures, statistical analysis, and discussion |
+| [`validate_project.py`](validate_project.py) | Fast deterministic and short-run implementation checks; it does not reproduce the production statistics |
+| [`requirements.txt`](requirements.txt) | Minimum compatible Python package versions |
+| [`Quantum_Tunneling_in_a_Double_Well_Potential_Using_Path_Integral_Monte_Carlo.pdf`](Quantum_Tunneling_in_a_Double_Well_Potential_Using_Path_Integral_Monte_Carlo.pdf) | Project report |
+| [`PHYS142_Double_Well_Overleaf.zip`](PHYS142_Double_Well_Overleaf.zip) | LaTeX source and report figures corresponding to the PDF |
+| [`PHYS142_Double_Well_Presentation_Main_Only.pptx`](PHYS142_Double_Well_Presentation_Main_Only.pptx) | 16-slide presentation with speaking notes |
 
-## How to run
+## Run the project
 
-Requires Python 3.10 or newer.
-
-```bash
-git clone <this repository's URL>
-cd double-well-mcmc
-python3 -m venv .venv
-source .venv/bin/activate
-pip install -r requirements.txt
-jupyter notebook double_well_mcmc.ipynb
-```
-
-Then run all cells in order (Kernel → Restart & Run All). To run the whole notebook from the command line and save the outputs in place:
+Python 3.10 or newer is recommended. Clone the repository, install the listed packages into an existing Python installation if needed, and open the notebook:
 
 ```bash
-jupyter nbconvert --to notebook --execute --inplace --ExecutePreprocessor.timeout=1800 double_well_mcmc.ipynb
+git clone https://github.com/RyanMoore-phys/Phys142-Double-Well-Potential-B.git
+cd Phys142-Double-Well-Potential-B
+python3 -m pip install -r requirements.txt
+python3 -m jupyter notebook double_well_mcmc.ipynb
 ```
 
-The full run takes about 3–4 minutes on an 8-core laptop and peaks at about 2 GB of memory. Each measurement runs 8 independent Markov chains in parallel threads (`N_CHAINS` in the first code cell). Every chain has its own fixed seed, so the numbers are reproducible on the same machine and library versions; the first call also spends a few seconds compiling the Numba kernels.
+Run cells in order from a fresh kernel. The production cells include multiple independent chains and runs of up to two million sweeps per chain, so a complete execution can be computationally expensive. The committed notebook retains the group's original saved outputs and figures for review without a rerun.
 
-## Method
+For a quick implementation check:
 
-* **Benchmark.** The Hamiltonian is discretized with second-order finite differences on $[-6, 6]$ and diagonalized (`scipy.linalg.eigh_tridiagonal`). This reproduces the Assignment 2 reference values of $E_0$ and $E_1$ to about $10^{-6}$.
-* **Path sampling.** Closed paths of $N = \beta/\delta\tau$ slices are weighted by $e^{-S_E}$, using the primitive discretized Euclidean action. Each sweep tries a Metropolis update of every slice with a uniform proposal of half-width $h = 2.5\sqrt{\delta\tau}$, which gives about 43% acceptance. An optional whole-path shift $x_i \to x_i + d$ can follow each sweep. The loops are compiled with Numba.
-* **Energy.** The virial estimator $\langle V + \tfrac12 xV'\rangle_\beta$ is measured every sweep. $E_0$ is taken at $\beta = 40$, from five values of $\delta\tau$ extrapolated to $\delta\tau \to 0$.
-* **Tunneling.** The correlation function $C(\tau) = \langle x(0)x(\tau)\rangle_\beta$ is averaged over all pairs of slices with an FFT. It is fit to the two-state form $|x_{01}|^2\cosh[\Delta E(\tau-\beta/2)]/\cosh(\beta\Delta E/2)$ at $\beta = 20$.
-* **Errors.** Errors follow Lab 12. Each chain is cut into blocks much longer than the integrated autocorrelation time, giving 64 block means per measurement. Block means give the errors on averages, and a block jackknife gives the errors on the fitted $\Delta E$ and $|x_{01}|$. Integrated autocorrelation times are reported for the energy and the path center $\bar x$.
-* **Finite temperature.** $\beta = 9, 4, 2, 1, 0.5$ are compared with the thermal density $\rho_\beta(x)$ and energy $\langle \hat H\rangle_\beta$ built from 40 eigenstates.
+```bash
+python3 validate_project.py
+```
 
-## Results
+The validation script checks the finite-difference spectrum, the FFT correlation against a direct calculation, local-action bookkeeping, invariance of the kinetic action under whole-path translations, a short sampler acceptance test, constrained correlation fitting, and the finite-spacing transfer-matrix gap. Passing it is an implementation check, not evidence that the saved long-run error bars have been independently reproduced.
 
-| Quantity | Path integral MCMC | Eigenstates |
-|---|---|---|
-| $E_0$ ($\beta = 40$, $\delta\tau \to 0$) | $1.2361 \pm 0.0021$ | $1.2345$ |
-| $\Delta E$ (local moves) | $0.111 \pm 0.005$ | $0.1124$ |
-| $\Delta E$ (local + shift moves) | $0.106 \pm 0.003$ | $0.1124$ |
-| $\lvert\langle\phi_0\lvert x\rvert\phi_1\rangle\rvert$ | $1.349 \pm 0.004$ | $1.3512$ |
-| $\langle \hat H\rangle_\beta$ for $\beta = 0.5$ to $9$ | agrees within $1.4\sigma$ at every $\beta$ | |
+## Numerical method
 
-Main findings:
+- **Benchmark:** The Hamiltonian is discretized with centered second-order finite differences on $[-6,6]$ and diagonalized with `scipy.linalg.eigh_tridiagonal`.
+- **Path sampling:** A periodic path of $N$ slices is weighted with the primitive Euclidean action. Each sweep attempts a local displacement of every slice. Selected runs also attempt a translation of the whole path, whose kinetic action is exactly invariant.
+- **Energy:** The virial estimator $\langle V+\tfrac12 xV'\rangle_\beta$ is measured every sweep. At nominal $\beta=40$, five imaginary-time spacings are extrapolated linearly in $\delta\tau^2$.
+- **Tunneling gap:** The parity-even correlation $C(\tau)=\langle x(0)x(\tau)\rangle_\beta$ is averaged over time origins with an FFT and fit to a two-state cosh form at $\beta=20$.
+- **Uncertainties:** Eight independently seeded chains are divided into blocks. Means use blocked standard errors, while fitted correlation parameters use a leave-one-block-out jackknife.
+- **Finite temperature:** Simulations at $\beta=9,4,2,1,0.5$ are compared with spectral thermal densities and energies.
 
-* $\beta$ must be large compared with $1/\Delta E \approx 8.9$, not just $1/(E_2 - E_0) \approx 0.56$. Otherwise the estimator returns roughly $(E_0+E_1)/2$, the energy of a particle localized in one well.
-* The primitive action gives energies that fall linearly in $\delta\tau^2$, by about 5% at $\delta\tau = 0.25$.
-* With local moves alone, the chain changes wells only once every $\sim 10^5$ sweeps at $\beta = 20$, and $\tau_{\text{int}}(\bar x) \approx 4.5\times10^4$ sweeps.
-* The whole-path shift move cuts $\tau_{\text{int}}(\bar x)$ to about 130 sweeps at $\beta = 20$, because most paths at that $\beta$ contain no kinks. At $\beta = 40$ it helps much less, because most paths contain kinks.
-* As $\beta \to 0$, the sampled density approaches the classical Boltzmann distribution $e^{-\beta V(x)}$.
+## Saved results
+
+These values are the saved notebook measurements, not a new rerun:
+
+| Quantity | Path-integral MCMC | Eigenstate benchmark |
+|---|---:|---:|
+| Continuum extrapolation at nominal $\beta=40$ | $1.2361\pm0.0021$ | $\langle H\rangle_{\beta=40}=1.2357$; $E_0=1.2345$ |
+| $\Delta E$ with local moves | $0.1107\pm0.0053$ | $0.11243$ |
+| $\Delta E$ with local and shift moves | $0.1060\pm0.0034$ | $0.11243$ |
+| $|\langle\phi_0|x|\phi_1\rangle|$ with local and shift moves | $1.3486\pm0.0036$ | $1.3512$ |
+| Thermal energies, $\beta=0.5$ through $9$ | Within $1.4$ reported standard errors | Spectral sum |
+
+The extrapolated energy at finite $\beta$ estimates the continuum **thermal** energy. It closely approximates $E_0$ here, but is not exactly the ground-state eigenvalue. A deterministic transfer-matrix check gives a primitive-action gap of approximately $0.11183$ at $\delta\tau=0.1$, compared with the continuum value $0.11243$; therefore finite spacing alone is too small to explain the full difference in the shifted-run central value.
+
+## Interpretation and limitations
+
+- All production chains start in the right well. At the finest spacing in Problem A, the unsymmetrized right-well occupation is $0.614\pm0.053$, so equal well sampling is not established by the symmetrized density.
+- The Problem B blocks span about five measured autocorrelation times of the path center. The autocorrelation time of the correlation estimator itself was not measured, so block independence for the gap fit remains a limitation.
+- Whole-path translations greatly improve path-center mixing, but $C(\tau)$ is even under a global sign reversal. Faster center mixing is therefore not, by itself, proof that the correlation estimator is fully equilibrated.
+- The gap was measured by MCMC at only $\delta\tau=0.1$; no MCMC continuum extrapolation of the gap was performed.
+- The displayed histogram statistic treats bins as independent and is descriptive, not a rigorous correlated goodness-of-fit test. Samples outside the plotted interval should also be monitored in future runs.
+- The spectral energy was checked for convergence in box size and number of eigenstates. Density convergence was not separately quantified in every histogram bin.
+- At high temperature the normalized density broadens on the scale $(\alpha\beta)^{-1/4}$; it does not approach a normalized uniform distribution on the real line.
+
+Useful follow-up checks would compare left- and right-well initializations, test the fitted gap against larger block sizes, measure autocorrelation for the correlation estimator, and repeat the gap calculation at several $\delta\tau$ values.
+
+## Reproducibility notes
+
+The original code rounds $N=\beta/\delta\tau$. For nominal $\delta\tau=0.15$ and $0.07$ in Problem A this gives effective inverse temperatures of $40.05$ and $39.97$. The induced thermal-energy shifts are negligible relative to the saved statistical errors, so the original results are retained. New simulations should choose integer $N$ first and then set $\delta\tau=\beta/N$.
+
+The local audit and fast validation were run with Python 3.11.13, NumPy 1.26.4, SciPy 1.13.1, Matplotlib 3.9.2, Numba 0.60.0, and nbformat 5.9.2. Exact results may vary slightly across platforms and library versions.
 
 ## References
 
-1. K. Banerjee and S. P. Bhatnagar, "Two-well oscillator", Phys. Rev. D **18**, 4767 (1978).
-2. S. Mittal, M. J. Westbroek, P. R. King, and D. D. Vvedensky, "Path integral Monte Carlo method for the quantum anharmonic oscillator", Eur. J. Phys. **41**, 055401 (2020).
-3. M. Creutz and B. Freedman, "A statistical approach to quantum mechanics", Ann. Phys. **132**, 427 (1981).
-4. H. Flyvbjerg and H. G. Petersen, "Error estimates on averages of correlated data", J. Chem. Phys. **91**, 461 (1989).
+1. K. Banerjee and S. P. Bhatnagar, “Two-well oscillator,” *Phys. Rev. D* **18**, 4767 (1978).
+2. S. Mittal, M. J. Westbroek, P. R. King, and D. D. Vvedensky, “Path integral Monte Carlo method for the quantum anharmonic oscillator,” *Eur. J. Phys.* **41**, 055401 (2020).
+3. M. Creutz and B. Freedman, “A statistical approach to quantum mechanics,” *Ann. Phys.* **132**, 427 (1981).
+4. H. Flyvbjerg and H. G. Petersen, “Error estimates on averages of correlated data,” *J. Chem. Phys.* **91**, 461 (1989).
