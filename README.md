@@ -20,7 +20,10 @@ Closed imaginary-time paths are sampled with Metropolis Monte Carlo. The saved n
 | [`requirements.txt`](requirements.txt) | Minimum compatible Python package versions |
 | [`Quantum_Tunneling_in_a_Double_Well_Potential_Using_Path_Integral_Monte_Carlo.pdf`](Quantum_Tunneling_in_a_Double_Well_Potential_Using_Path_Integral_Monte_Carlo.pdf) | Project report |
 | [`PHYS142_Double_Well_Overleaf.zip`](PHYS142_Double_Well_Overleaf.zip) | LaTeX source and report figures corresponding to the PDF |
-| [`PHYS142_Double_Well_Presentation_Main_Only.pptx`](PHYS142_Double_Well_Presentation_Main_Only.pptx) | 16-slide presentation with speaking notes |
+| [`PHYS142_Double_Well_Presentation_Final.pptx`](PHYS142_Double_Well_Presentation_Final.pptx) | 16-slide presentation with the matched scan and speaking notes |
+| [`PHYS142_Double_Well_Presentation_Final.pdf`](PHYS142_Double_Well_Presentation_Final.pdf) | Slide-only presentation PDF |
+| [`energy_scan.py`](energy_scan.py), [`energy_scan_results.json`](energy_scan_results.json) | Matched $\beta=40$ scan and recorded chain statistics, transfer-matrix energies, and fits |
+| [`plot_energy_scan.py`](plot_energy_scan.py), [`energy_scan_matched.png`](energy_scan_matched.png) | Figure generation and comparison plot |
 
 ## Run the project
 
@@ -66,9 +69,32 @@ These values are the saved notebook measurements, not a new rerun:
 
 The extrapolated energy at finite $\beta$ estimates the continuum **thermal** energy. It closely approximates $E_0$ here, but is not exactly the ground-state eigenvalue. A deterministic transfer-matrix check gives a primitive-action gap of approximately $0.11183$ at $\delta\tau=0.1$, compared with the continuum value $0.11243$; therefore finite spacing alone is too small to explain the full difference in the shifted-run central value.
 
+## Extension after presentation feedback
+
+The instructor asked how the slide 7 energy scan would look with whole-path translations and whether finer grids would support the linear extrapolation. We kept the original local-only results and ran a separate matched comparison at exactly $\beta=40$ using $N=160,200,267,400,571,800,1000,1600$ and $\delta\tau=40/N$. Each scheme used eight independently seeded chains per spacing, four started in each well, 400,000 sweeps per chain, and 20% burn-in. Energy errors use the standard error across the eight chain means.
+
+Both schemes target the same equilibrium energy for the primitive action. The figure shows the two MCMC scans and a deterministic energy from the transfer-matrix marginal at each spacing. We compared a linear fit in $u=\delta\tau^2$, a linear fit restricted to $\delta\tau\le0.1$, and a quadratic fit in $u$.
+
+| Fit | Local intercept | Local + shift intercept |
+|---|---:|---:|
+| Linear, all eight spacings | 1.23616 ± 0.00208 | 1.23383 ± 0.00100 |
+| Linear, five spacings with $\delta\tau\le0.1$ | 1.24257 ± 0.00526 | 1.23546 ± 0.00244 |
+| Quadratic in $u$, all eight spacings | 1.23676 ± 0.00305 | 1.23419 ± 0.00150 |
+
+At each spacing the methods agree within 1.14 combined standard errors. Local + shift had smaller estimated energy errors at all eight spacings. At the finest spacing, the mean estimated energy autocorrelation fell from 470 to 171 sweeps. The MCMC uncertainties are too large to resolve curvature. In the deterministic data, the largest residual relative to an unweighted straight line fell from about 0.00096 across the full range to 0.000031 across the fine subset. The fine-subset deterministic intercept was 1.23571, consistent with the spectral thermal energy of 1.2357. Fit uncertainties quantify the sampling errors propagated through each fit and leave residual equilibration and model bias unaccounted for.
+
+Replot the saved data or repeat the scan with the existing Python installation:
+
+```bash
+python3 plot_energy_scan.py energy_scan_results.json energy_scan_matched.png
+OPENBLAS_NUM_THREADS=1 python3 energy_scan.py --output energy_scan_rerun.json
+```
+
+The scan reuses the notebook's sampling kernels and reports the energy autocorrelation, acceptance, and fraction of positive path centers for each chain. Use a different output filename for a rerun so the archived dataset remains available.
+
 ## Interpretation and limitations
 
-- All production chains start in the right well. At the finest spacing in Problem A, the unsymmetrized right-well occupation is $0.614\pm0.053$, so equal well sampling is not established by the symmetrized density.
+- All original production chains start in the right well. At the finest spacing in the original Problem A scan, the unsymmetrized right-well occupation is $0.614\pm0.053$, so equal well sampling is not established by the symmetrized density.
 - The Problem B blocks span about five measured autocorrelation times of the path center. The autocorrelation time of the correlation estimator itself was not measured, so block independence for the gap fit remains a limitation.
 - Whole-path translations greatly improve path-center mixing, but $C(\tau)$ is even under a global sign reversal. Faster center mixing is therefore not, by itself, proof that the correlation estimator is fully equilibrated.
 - The gap was measured by MCMC at only $\delta\tau=0.1$; no MCMC continuum extrapolation of the gap was performed.

@@ -1,0 +1,1261 @@
+{
+  "beta": 40,
+  "seed": 142400,
+  "sweeps": 400000,
+  "chains": 8,
+  "burn_fraction": 0.2,
+  "rows": [
+    {
+      "n": 160,
+      "dtau": 0.25,
+      "transfer_energy": 1.1757014411948927,
+      "transfer_grid_difference": 2.220446049250313e-16,
+      "local": {
+        "energy": 1.174651498395917,
+        "se": 0.0009308718002759294,
+        "tau_energy": 6.592012682726543,
+        "chains": [
+          {
+            "start": -1,
+            "energy": 1.1744119954312215,
+            "tau_energy": 6.654571129972902,
+            "right_center_fraction": 0.48034375,
+            "local_acceptance": 0.40887028125,
+            "shift_acceptance": 0.0
+          },
+          {
+            "start": 1,
+            "energy": 1.1752503247014339,
+            "tau_energy": 6.3671950182114765,
+            "right_center_fraction": 0.573646875,
+            "local_acceptance": 0.4084293125,
+            "shift_acceptance": 0.0
+          },
+          {
+            "start": -1,
+            "energy": 1.1733287870437412,
+            "tau_energy": 6.5400918825159975,
+            "right_center_fraction": 0.4517875,
+            "local_acceptance": 0.408772015625,
+            "shift_acceptance": 0.0
+          },
+          {
+            "start": 1,
+            "energy": 1.173088892449519,
+            "tau_energy": 6.667675540771457,
+            "right_center_fraction": 0.5778,
+            "local_acceptance": 0.409026546875,
+            "shift_acceptance": 0.0
+          },
+          {
+            "start": -1,
+            "energy": 1.1808342833711944,
+            "tau_energy": 6.716784523297307,
+            "right_center_fraction": 0.4643125,
+            "local_acceptance": 0.408532234375,
+            "shift_acceptance": 0.0
+          },
+          {
+            "start": 1,
+            "energy": 1.174232491992151,
+            "tau_energy": 6.556666802446678,
+            "right_center_fraction": 0.499525,
+            "local_acceptance": 0.408643828125,
+            "shift_acceptance": 0.0
+          },
+          {
+            "start": -1,
+            "energy": 1.1734027215981102,
+            "tau_energy": 6.706041839961742,
+            "right_center_fraction": 0.43898125,
+            "local_acceptance": 0.408787421875,
+            "shift_acceptance": 0.0
+          },
+          {
+            "start": 1,
+            "energy": 1.1726624905799652,
+            "tau_energy": 6.527074724634785,
+            "right_center_fraction": 0.591225,
+            "local_acceptance": 0.40877396875,
+            "shift_acceptance": 0.0
+          }
+        ]
+      },
+      "shift": {
+        "energy": 1.1756434153230444,
+        "se": 0.0008600737316883196,
+        "tau_energy": 5.561310163582427,
+        "chains": [
+          {
+            "start": -1,
+            "energy": 1.1769033714115769,
+            "tau_energy": 5.725906966951458,
+            "right_center_fraction": 0.436953125,
+            "local_acceptance": 0.408734765625,
+            "shift_acceptance": 0.0357675
+          },
+          {
+            "start": 1,
+            "energy": 1.1722119296571885,
+            "tau_energy": 5.666582902024579,
+            "right_center_fraction": 0.4887,
+            "local_acceptance": 0.40888346875,
+            "shift_acceptance": 0.036155
+          },
+          {
+            "start": -1,
+            "energy": 1.176176554638842,
+            "tau_energy": 5.439282235529102,
+            "right_center_fraction": 0.55798125,
+            "local_acceptance": 0.4086804375,
+            "shift_acceptance": 0.0352925
+          },
+          {
+            "start": 1,
+            "energy": 1.179023219390368,
+            "tau_energy": 5.293291989625086,
+            "right_center_fraction": 0.5416625,
+            "local_acceptance": 0.4084144375,
+            "shift_acceptance": 0.035965
+          },
+          {
+            "start": -1,
+            "energy": 1.1764198815411873,
+            "tau_energy": 5.573484937567501,
+            "right_center_fraction": 0.4760625,
+            "local_acceptance": 0.408536140625,
+            "shift_acceptance": 0.03557
+          },
+          {
+            "start": 1,
+            "energy": 1.172591331195622,
+            "tau_energy": 5.745539128048415,
+            "right_center_fraction": 0.545034375,
+            "local_acceptance": 0.408972140625,
+            "shift_acceptance": 0.03599
+          },
+          {
+            "start": -1,
+            "energy": 1.1776844961706334,
+            "tau_energy": 5.51203523797034,
+            "right_center_fraction": 0.541596875,
+            "local_acceptance": 0.408485921875,
+            "shift_acceptance": 0.035665
+          },
+          {
+            "start": 1,
+            "energy": 1.1741365385789382,
+            "tau_energy": 5.534357910942938,
+            "right_center_fraction": 0.542103125,
+            "local_acceptance": 0.408464453125,
+            "shift_acceptance": 0.0356825
+          }
+        ]
+      }
+    },
+    {
+      "n": 200,
+      "dtau": 0.2,
+      "transfer_energy": 1.195758381959177,
+      "transfer_grid_difference": 6.661338147750939e-16,
+      "local": {
+        "energy": 1.197354627886015,
+        "se": 0.0017393171835771645,
+        "tau_energy": 9.262983887495494,
+        "chains": [
+          {
+            "start": -1,
+            "energy": 1.2039101567590274,
+            "tau_energy": 9.303112281166934,
+            "right_center_fraction": 0.65435,
+            "local_acceptance": 0.416494425,
+            "shift_acceptance": 0.0
+          },
+          {
+            "start": 1,
+            "energy": 1.2051217124994007,
+            "tau_energy": 9.298192220254851,
+            "right_center_fraction": 0.786625,
+            "local_acceptance": 0.4168541625,
+            "shift_acceptance": 0.0
+          },
+          {
+            "start": -1,
+            "energy": 1.1945982884905437,
+            "tau_energy": 9.119805179513957,
+            "right_center_fraction": 0.54815,
+            "local_acceptance": 0.4170353625,
+            "shift_acceptance": 0.0
+          },
+          {
+            "start": 1,
+            "energy": 1.1964738749500439,
+            "tau_energy": 9.287336029677395,
+            "right_center_fraction": 0.5644,
+            "local_acceptance": 0.4168841375,
+            "shift_acceptance": 0.0
+          },
+          {
+            "start": -1,
+            "energy": 1.1945556023295234,
+            "tau_energy": 8.992474974103631,
+            "right_center_fraction": 0.6014875,
+            "local_acceptance": 0.416867425,
+            "shift_acceptance": 0.0
+          },
+          {
+            "start": 1,
+            "energy": 1.1917601812154242,
+            "tau_energy": 9.517846099020927,
+            "right_center_fraction": 0.413375,
+            "local_acceptance": 0.4169365875,
+            "shift_acceptance": 0.0
+          },
+          {
+            "start": -1,
+            "energy": 1.1990350625400699,
+            "tau_energy": 9.262170508665989,
+            "right_center_fraction": 0.36406875,
+            "local_acceptance": 0.41703235,
+            "shift_acceptance": 0.0
+          },
+          {
+            "start": 1,
+            "energy": 1.1933821443040862,
+            "tau_energy": 9.322933807560272,
+            "right_center_fraction": 0.458715625,
+            "local_acceptance": 0.4170535625,
+            "shift_acceptance": 0.0
+          }
+        ]
+      },
+      "shift": {
+        "energy": 1.1954087920522878,
+        "se": 0.001660203867752925,
+        "tau_energy": 7.5267226573516695,
+        "chains": [
+          {
+            "start": -1,
+            "energy": 1.1968099002355432,
+            "tau_energy": 7.7965179617074485,
+            "right_center_fraction": 0.453890625,
+            "local_acceptance": 0.417148175,
+            "shift_acceptance": 0.0357325
+          },
+          {
+            "start": 1,
+            "energy": 1.2000979552353688,
+            "tau_energy": 7.11229539566168,
+            "right_center_fraction": 0.512321875,
+            "local_acceptance": 0.4170351,
+            "shift_acceptance": 0.0362175
+          },
+          {
+            "start": -1,
+            "energy": 1.1976817526962362,
+            "tau_energy": 7.513068696184971,
+            "right_center_fraction": 0.58463125,
+            "local_acceptance": 0.41686405,
+            "shift_acceptance": 0.035595
+          },
+          {
+            "start": 1,
+            "energy": 1.1949644680850389,
+            "tau_energy": 7.288840540989223,
+            "right_center_fraction": 0.551003125,
+            "local_acceptance": 0.417029725,
+            "shift_acceptance": 0.03583
+          },
+          {
+            "start": -1,
+            "energy": 1.192671944226106,
+            "tau_energy": 7.708158254829729,
+            "right_center_fraction": 0.42386875,
+            "local_acceptance": 0.41722745,
+            "shift_acceptance": 0.0361375
+          },
+          {
+            "start": 1,
+            "energy": 1.2013872979573585,
+            "tau_energy": 7.1389405692920604,
+            "right_center_fraction": 0.520109375,
+            "local_acceptance": 0.4167182625,
+            "shift_acceptance": 0.0356975
+          },
+          {
+            "start": -1,
+            "energy": 1.186704057912898,
+            "tau_energy": 8.128839291649632,
+            "right_center_fraction": 0.463090625,
+            "local_acceptance": 0.41738145,
+            "shift_acceptance": 0.035515
+          },
+          {
+            "start": 1,
+            "energy": 1.1929529600697528,
+            "tau_energy": 7.527120548498615,
+            "right_center_fraction": 0.533815625,
+            "local_acceptance": 0.417188825,
+            "shift_acceptance": 0.035535
+          }
+        ]
+      }
+    },
+    {
+      "n": 267,
+      "dtau": 0.149812734082397,
+      "transfer_energy": 1.2125356657964508,
+      "transfer_grid_difference": 0.0,
+      "local": {
+        "energy": 1.2122500602834128,
+        "se": 0.0027524448092352254,
+        "tau_energy": 15.306608852076309,
+        "chains": [
+          {
+            "start": -1,
+            "energy": 1.200895525466754,
+            "tau_energy": 14.733901053412092,
+            "right_center_fraction": 0.580753125,
+            "local_acceptance": 0.4240985674157303,
+            "shift_acceptance": 0.0
+          },
+          {
+            "start": 1,
+            "energy": 1.2063997128996802,
+            "tau_energy": 14.62077352252527,
+            "right_center_fraction": 0.3907,
+            "local_acceptance": 0.4240751498127341,
+            "shift_acceptance": 0.0
+          },
+          {
+            "start": -1,
+            "energy": 1.219623720699257,
+            "tau_energy": 14.661644560785064,
+            "right_center_fraction": 0.634628125,
+            "local_acceptance": 0.423858904494382,
+            "shift_acceptance": 0.0
+          },
+          {
+            "start": 1,
+            "energy": 1.2149128759928338,
+            "tau_energy": 15.762472843253198,
+            "right_center_fraction": 0.597275,
+            "local_acceptance": 0.42404412921348317,
+            "shift_acceptance": 0.0
+          },
+          {
+            "start": -1,
+            "energy": 1.2222406380002897,
+            "tau_energy": 15.076410259767178,
+            "right_center_fraction": 0.2799125,
+            "local_acceptance": 0.42385808988764045,
+            "shift_acceptance": 0.0
+          },
+          {
+            "start": 1,
+            "energy": 1.2033453222322243,
+            "tau_energy": 15.746124648868275,
+            "right_center_fraction": 0.4460875,
+            "local_acceptance": 0.42413977528089886,
+            "shift_acceptance": 0.0
+          },
+          {
+            "start": -1,
+            "energy": 1.2163000667351545,
+            "tau_energy": 15.340945316342149,
+            "right_center_fraction": 0.581640625,
+            "local_acceptance": 0.42407691011235954,
+            "shift_acceptance": 0.0
+          },
+          {
+            "start": 1,
+            "energy": 1.2142826202411088,
+            "tau_energy": 16.51059861165725,
+            "right_center_fraction": 0.32723125,
+            "local_acceptance": 0.42387299625468167,
+            "shift_acceptance": 0.0
+          }
+        ]
+      },
+      "shift": {
+        "energy": 1.2133418204224575,
+        "se": 0.0011474503123394394,
+        "tau_energy": 11.03894458949619,
+        "chains": [
+          {
+            "start": -1,
+            "energy": 1.215216302237963,
+            "tau_energy": 11.074120636949928,
+            "right_center_fraction": 0.59744375,
+            "local_acceptance": 0.4239837265917603,
+            "shift_acceptance": 0.035665
+          },
+          {
+            "start": 1,
+            "energy": 1.2159815646378753,
+            "tau_energy": 11.329271476360399,
+            "right_center_fraction": 0.421909375,
+            "local_acceptance": 0.4239173970037453,
+            "shift_acceptance": 0.035855
+          },
+          {
+            "start": -1,
+            "energy": 1.2145232684518177,
+            "tau_energy": 10.256834226177515,
+            "right_center_fraction": 0.5018375,
+            "local_acceptance": 0.423930627340824,
+            "shift_acceptance": 0.035905
+          },
+          {
+            "start": 1,
+            "energy": 1.2079992942025222,
+            "tau_energy": 11.585388338983488,
+            "right_center_fraction": 0.417178125,
+            "local_acceptance": 0.42413553370786516,
+            "shift_acceptance": 0.03635
+          },
+          {
+            "start": -1,
+            "energy": 1.211641560408248,
+            "tau_energy": 11.234560247050053,
+            "right_center_fraction": 0.4261875,
+            "local_acceptance": 0.4240376966292135,
+            "shift_acceptance": 0.035915
+          },
+          {
+            "start": 1,
+            "energy": 1.2149791564968973,
+            "tau_energy": 11.092625631723594,
+            "right_center_fraction": 0.650409375,
+            "local_acceptance": 0.42406534644194754,
+            "shift_acceptance": 0.03615
+          },
+          {
+            "start": -1,
+            "energy": 1.2169181166956133,
+            "tau_energy": 10.954012959624873,
+            "right_center_fraction": 0.451628125,
+            "local_acceptance": 0.4241303745318352,
+            "shift_acceptance": 0.036335
+          },
+          {
+            "start": 1,
+            "energy": 1.2094753002487246,
+            "tau_energy": 10.784743199099669,
+            "right_center_fraction": 0.5085875,
+            "local_acceptance": 0.4239871161048689,
+            "shift_acceptance": 0.03539
+          }
+        ]
+      }
+    },
+    {
+      "n": 400,
+      "dtau": 0.1,
+      "transfer_energy": 1.2251331446587062,
+      "transfer_grid_difference": 4.440892098500626e-16,
+      "local": {
+        "energy": 1.2230607328297887,
+        "se": 0.004901381139138676,
+        "tau_energy": 33.66512791280515,
+        "chains": [
+          {
+            "start": -1,
+            "energy": 1.2224596456407113,
+            "tau_energy": 34.28297513776257,
+            "right_center_fraction": 0.51680625,
+            "local_acceptance": 0.42928264375,
+            "shift_acceptance": 0.0
+          },
+          {
+            "start": 1,
+            "energy": 1.2252367106333204,
+            "tau_energy": 33.90541087276723,
+            "right_center_fraction": 0.475975,
+            "local_acceptance": 0.42929798125,
+            "shift_acceptance": 0.0
+          },
+          {
+            "start": -1,
+            "energy": 1.2215823633777065,
+            "tau_energy": 31.707909938419046,
+            "right_center_fraction": 0.903765625,
+            "local_acceptance": 0.4293707375,
+            "shift_acceptance": 0.0
+          },
+          {
+            "start": 1,
+            "energy": 1.253344119834423,
+            "tau_energy": 34.31721543498276,
+            "right_center_fraction": 0.95921875,
+            "local_acceptance": 0.42901456875,
+            "shift_acceptance": 0.0
+          },
+          {
+            "start": -1,
+            "energy": 1.2178586154707323,
+            "tau_energy": 34.67939814941459,
+            "right_center_fraction": 0.64138125,
+            "local_acceptance": 0.429402825,
+            "shift_acceptance": 0.0
+          },
+          {
+            "start": 1,
+            "energy": 1.2077763134606465,
+            "tau_energy": 32.444464235911965,
+            "right_center_fraction": 0.6652,
+            "local_acceptance": 0.42934210625,
+            "shift_acceptance": 0.0
+          },
+          {
+            "start": -1,
+            "energy": 1.2106528847887394,
+            "tau_energy": 34.07589189638177,
+            "right_center_fraction": 0.385221875,
+            "local_acceptance": 0.4294220125,
+            "shift_acceptance": 0.0
+          },
+          {
+            "start": 1,
+            "energy": 1.2255752094320314,
+            "tau_energy": 33.907757636801236,
+            "right_center_fraction": 0.24075,
+            "local_acceptance": 0.4293079875,
+            "shift_acceptance": 0.0
+          }
+        ]
+      },
+      "shift": {
+        "energy": 1.2246660504739135,
+        "se": 0.002304549282941322,
+        "tau_energy": 20.201275021564925,
+        "chains": [
+          {
+            "start": -1,
+            "energy": 1.235697378209778,
+            "tau_energy": 15.276657327571295,
+            "right_center_fraction": 0.4688125,
+            "local_acceptance": 0.42911643125,
+            "shift_acceptance": 0.0368
+          },
+          {
+            "start": 1,
+            "energy": 1.2161681011238286,
+            "tau_energy": 21.85333770452905,
+            "right_center_fraction": 0.64113125,
+            "local_acceptance": 0.4294158125,
+            "shift_acceptance": 0.03587
+          },
+          {
+            "start": -1,
+            "energy": 1.2290016486509239,
+            "tau_energy": 19.256516563205096,
+            "right_center_fraction": 0.510328125,
+            "local_acceptance": 0.4292729625,
+            "shift_acceptance": 0.03617
+          },
+          {
+            "start": 1,
+            "energy": 1.2236764477036208,
+            "tau_energy": 18.77355502218072,
+            "right_center_fraction": 0.436903125,
+            "local_acceptance": 0.429282675,
+            "shift_acceptance": 0.036415
+          },
+          {
+            "start": -1,
+            "energy": 1.2232497561930504,
+            "tau_energy": 26.753920542319946,
+            "right_center_fraction": 0.52714375,
+            "local_acceptance": 0.4293924,
+            "shift_acceptance": 0.0354125
+          },
+          {
+            "start": 1,
+            "energy": 1.216104566074946,
+            "tau_energy": 21.730167534495802,
+            "right_center_fraction": 0.35791875,
+            "local_acceptance": 0.42930945625,
+            "shift_acceptance": 0.0358425
+          },
+          {
+            "start": -1,
+            "energy": 1.2268327866960027,
+            "tau_energy": 18.125476979787354,
+            "right_center_fraction": 0.58435625,
+            "local_acceptance": 0.42922795625,
+            "shift_acceptance": 0.0362375
+          },
+          {
+            "start": 1,
+            "energy": 1.2265977191391588,
+            "tau_energy": 19.840568498430134,
+            "right_center_fraction": 0.527378125,
+            "local_acceptance": 0.42921601875,
+            "shift_acceptance": 0.0368175
+          }
+        ]
+      }
+    },
+    {
+      "n": 571,
+      "dtau": 0.07005253940455342,
+      "transfer_energy": 1.2304795225113792,
+      "transfer_grid_difference": 2.220446049250313e-16,
+      "local": {
+        "energy": 1.2307252254105858,
+        "se": 0.00320503976109605,
+        "tau_energy": 65.26671867414566,
+        "chains": [
+          {
+            "start": -1,
+            "energy": 1.2321425234947903,
+            "tau_energy": 61.48960084717271,
+            "right_center_fraction": 0.077303125,
+            "local_acceptance": 0.43155638353765324,
+            "shift_acceptance": 0.0
+          },
+          {
+            "start": 1,
+            "energy": 1.2360661985276786,
+            "tau_energy": 60.057719805388096,
+            "right_center_fraction": 0.58831875,
+            "local_acceptance": 0.4315142513134851,
+            "shift_acceptance": 0.0
+          },
+          {
+            "start": -1,
+            "energy": 1.232601831451315,
+            "tau_energy": 63.089904670690956,
+            "right_center_fraction": 0.34435625,
+            "local_acceptance": 0.4316473992994746,
+            "shift_acceptance": 0.0
+          },
+          {
+            "start": 1,
+            "energy": 1.2434026095932127,
+            "tau_energy": 70.11890196942292,
+            "right_center_fraction": 1.0,
+            "local_acceptance": 0.4314850700525394,
+            "shift_acceptance": 0.0
+          },
+          {
+            "start": -1,
+            "energy": 1.2192698967080566,
+            "tau_energy": 68.54386243401085,
+            "right_center_fraction": 0.455340625,
+            "local_acceptance": 0.43165418126094574,
+            "shift_acceptance": 0.0
+          },
+          {
+            "start": 1,
+            "energy": 1.2156649518959826,
+            "tau_energy": 62.56629486546456,
+            "right_center_fraction": 0.374065625,
+            "local_acceptance": 0.431723704028021,
+            "shift_acceptance": 0.0
+          },
+          {
+            "start": -1,
+            "energy": 1.2312172212620707,
+            "tau_energy": 71.77761444266936,
+            "right_center_fraction": 0.42564375,
+            "local_acceptance": 0.43154627845884413,
+            "shift_acceptance": 0.0
+          },
+          {
+            "start": 1,
+            "energy": 1.2354365703515795,
+            "tau_energy": 64.48985035834582,
+            "right_center_fraction": 0.49923125,
+            "local_acceptance": 0.4315403852889667,
+            "shift_acceptance": 0.0
+          }
+        ]
+      },
+      "shift": {
+        "energy": 1.2275307883426547,
+        "se": 0.0014466231802930073,
+        "tau_energy": 41.512727843485024,
+        "chains": [
+          {
+            "start": -1,
+            "energy": 1.2317726589259543,
+            "tau_energy": 41.77043112588363,
+            "right_center_fraction": 0.526159375,
+            "local_acceptance": 0.43161386164623466,
+            "shift_acceptance": 0.035485
+          },
+          {
+            "start": 1,
+            "energy": 1.2254454559522892,
+            "tau_energy": 36.503060686326045,
+            "right_center_fraction": 0.43825,
+            "local_acceptance": 0.4315689754816112,
+            "shift_acceptance": 0.037065
+          },
+          {
+            "start": -1,
+            "energy": 1.2305767740307332,
+            "tau_energy": 32.53015091829394,
+            "right_center_fraction": 0.57375625,
+            "local_acceptance": 0.43153397985989495,
+            "shift_acceptance": 0.036135
+          },
+          {
+            "start": 1,
+            "energy": 1.218791801265868,
+            "tau_energy": 47.308458696936945,
+            "right_center_fraction": 0.23891875,
+            "local_acceptance": 0.43161343695271454,
+            "shift_acceptance": 0.03672
+          },
+          {
+            "start": -1,
+            "energy": 1.2270222636725443,
+            "tau_energy": 48.19867239062305,
+            "right_center_fraction": 0.288665625,
+            "local_acceptance": 0.4316778984238179,
+            "shift_acceptance": 0.035775
+          },
+          {
+            "start": 1,
+            "energy": 1.2303779370073515,
+            "tau_energy": 40.68148014048928,
+            "right_center_fraction": 0.48060625,
+            "local_acceptance": 0.43165845008756565,
+            "shift_acceptance": 0.0357875
+          },
+          {
+            "start": -1,
+            "energy": 1.2283746361405619,
+            "tau_energy": 44.474002119571495,
+            "right_center_fraction": 0.5741125,
+            "local_acceptance": 0.4316394570928196,
+            "shift_acceptance": 0.035645
+          },
+          {
+            "start": 1,
+            "energy": 1.227884779745936,
+            "tau_energy": 40.63556666975582,
+            "right_center_fraction": 0.600221875,
+            "local_acceptance": 0.43158018826619965,
+            "shift_acceptance": 0.03648
+          }
+        ]
+      }
+    },
+    {
+      "n": 800,
+      "dtau": 0.05,
+      "transfer_energy": 1.2330484565442155,
+      "transfer_grid_difference": 4.440892098500626e-16,
+      "local": {
+        "energy": 1.242569909826121,
+        "se": 0.0075709996227720745,
+        "tau_energy": 128.74812522984388,
+        "chains": [
+          {
+            "start": -1,
+            "energy": 1.241410054588038,
+            "tau_energy": 134.5025882138709,
+            "right_center_fraction": 0.46113125,
+            "local_acceptance": 0.4326357,
+            "shift_acceptance": 0.0
+          },
+          {
+            "start": 1,
+            "energy": 1.2525664933758816,
+            "tau_energy": 149.53586950099864,
+            "right_center_fraction": 0.222015625,
+            "local_acceptance": 0.4326708375,
+            "shift_acceptance": 0.0
+          },
+          {
+            "start": -1,
+            "energy": 1.2616569480073343,
+            "tau_energy": 146.4872377954576,
+            "right_center_fraction": 0.0,
+            "local_acceptance": 0.432603584375,
+            "shift_acceptance": 0.0
+          },
+          {
+            "start": 1,
+            "energy": 1.2182875740630785,
+            "tau_energy": 100.64700118539302,
+            "right_center_fraction": 0.742853125,
+            "local_acceptance": 0.4327067625,
+            "shift_acceptance": 0.0
+          },
+          {
+            "start": -1,
+            "energy": 1.218204427384879,
+            "tau_energy": 138.27035445216845,
+            "right_center_fraction": 0.55504375,
+            "local_acceptance": 0.432744734375,
+            "shift_acceptance": 0.0
+          },
+          {
+            "start": 1,
+            "energy": 1.220009054853853,
+            "tau_energy": 123.50974383926119,
+            "right_center_fraction": 0.64694375,
+            "local_acceptance": 0.432721525,
+            "shift_acceptance": 0.0
+          },
+          {
+            "start": -1,
+            "energy": 1.2718030708973784,
+            "tau_energy": 120.50516258113407,
+            "right_center_fraction": 0.0,
+            "local_acceptance": 0.432640065625,
+            "shift_acceptance": 0.0
+          },
+          {
+            "start": 1,
+            "energy": 1.2566216554385243,
+            "tau_energy": 116.52704427046726,
+            "right_center_fraction": 1.0,
+            "local_acceptance": 0.4326137625,
+            "shift_acceptance": 0.0
+          }
+        ]
+      },
+      "shift": {
+        "energy": 1.233058719865817,
+        "se": 0.0035637910107796707,
+        "tau_energy": 68.54441403774509,
+        "chains": [
+          {
+            "start": -1,
+            "energy": 1.2158423182450293,
+            "tau_energy": 71.37436683714782,
+            "right_center_fraction": 0.50525,
+            "local_acceptance": 0.432696365625,
+            "shift_acceptance": 0.036105
+          },
+          {
+            "start": 1,
+            "energy": 1.2337913216594905,
+            "tau_energy": 45.91227332550839,
+            "right_center_fraction": 0.687825,
+            "local_acceptance": 0.43266526875,
+            "shift_acceptance": 0.0362325
+          },
+          {
+            "start": -1,
+            "energy": 1.2358032663486498,
+            "tau_energy": 81.73553086261201,
+            "right_center_fraction": 0.65231875,
+            "local_acceptance": 0.432766678125,
+            "shift_acceptance": 0.036295
+          },
+          {
+            "start": 1,
+            "energy": 1.2270504820410617,
+            "tau_energy": 74.49936754049651,
+            "right_center_fraction": 0.37764375,
+            "local_acceptance": 0.432737875,
+            "shift_acceptance": 0.03647
+          },
+          {
+            "start": -1,
+            "energy": 1.2395353547217907,
+            "tau_energy": 43.0893551815847,
+            "right_center_fraction": 0.370284375,
+            "local_acceptance": 0.43269486875,
+            "shift_acceptance": 0.036685
+          },
+          {
+            "start": 1,
+            "energy": 1.2421353190492677,
+            "tau_energy": 65.2746453669838,
+            "right_center_fraction": 0.8585,
+            "local_acceptance": 0.432630946875,
+            "shift_acceptance": 0.034965
+          },
+          {
+            "start": -1,
+            "energy": 1.2242578219786484,
+            "tau_energy": 117.75740235962772,
+            "right_center_fraction": 0.387378125,
+            "local_acceptance": 0.432728034375,
+            "shift_acceptance": 0.0358075
+          },
+          {
+            "start": 1,
+            "energy": 1.2460538748825984,
+            "tau_energy": 48.71237082799981,
+            "right_center_fraction": 0.393753125,
+            "local_acceptance": 0.43260483125,
+            "shift_acceptance": 0.0360275
+          }
+        ]
+      }
+    },
+    {
+      "n": 1000,
+      "dtau": 0.04,
+      "transfer_energy": 1.2340159621036613,
+      "transfer_grid_difference": 1.9984014443252818e-15,
+      "local": {
+        "energy": 1.2420466014585554,
+        "se": 0.009799856687162399,
+        "tau_energy": 194.23719779114498,
+        "chains": [
+          {
+            "start": -1,
+            "energy": 1.2124630560036849,
+            "tau_energy": 165.73421701211177,
+            "right_center_fraction": 0.899665625,
+            "local_acceptance": 0.433103645,
+            "shift_acceptance": 0.0
+          },
+          {
+            "start": 1,
+            "energy": 1.2458193727299,
+            "tau_energy": 209.57547633223132,
+            "right_center_fraction": 1.0,
+            "local_acceptance": 0.43305723,
+            "shift_acceptance": 0.0
+          },
+          {
+            "start": -1,
+            "energy": 1.2474445882391105,
+            "tau_energy": 198.817735088154,
+            "right_center_fraction": 0.123015625,
+            "local_acceptance": 0.4330851225,
+            "shift_acceptance": 0.0
+          },
+          {
+            "start": 1,
+            "energy": 1.2725048904357221,
+            "tau_energy": 227.583771526769,
+            "right_center_fraction": 1.0,
+            "local_acceptance": 0.4331091375,
+            "shift_acceptance": 0.0
+          },
+          {
+            "start": -1,
+            "energy": 1.1981416710768713,
+            "tau_energy": 196.57360429642273,
+            "right_center_fraction": 0.73189375,
+            "local_acceptance": 0.4331287375,
+            "shift_acceptance": 0.0
+          },
+          {
+            "start": 1,
+            "energy": 1.2658340238765124,
+            "tau_energy": 194.12618400695752,
+            "right_center_fraction": 0.897390625,
+            "local_acceptance": 0.4330449925,
+            "shift_acceptance": 0.0
+          },
+          {
+            "start": -1,
+            "energy": 1.2248608802145258,
+            "tau_energy": 193.96652496984444,
+            "right_center_fraction": 0.457871875,
+            "local_acceptance": 0.4330894125,
+            "shift_acceptance": 0.0
+          },
+          {
+            "start": 1,
+            "energy": 1.2693043290921155,
+            "tau_energy": 167.5200690966691,
+            "right_center_fraction": 1.0,
+            "local_acceptance": 0.4330324475,
+            "shift_acceptance": 0.0
+          }
+        ]
+      },
+      "shift": {
+        "energy": 1.237316088455036,
+        "se": 0.0036475900584938144,
+        "tau_energy": 88.2388693574708,
+        "chains": [
+          {
+            "start": -1,
+            "energy": 1.2402099298421145,
+            "tau_energy": 74.27839636520856,
+            "right_center_fraction": 0.488371875,
+            "local_acceptance": 0.433087435,
+            "shift_acceptance": 0.0364625
+          },
+          {
+            "start": 1,
+            "energy": 1.2412660259659853,
+            "tau_energy": 107.70386217286931,
+            "right_center_fraction": 0.559028125,
+            "local_acceptance": 0.43309234,
+            "shift_acceptance": 0.035495
+          },
+          {
+            "start": -1,
+            "energy": 1.2559406655330463,
+            "tau_energy": 35.13296588766883,
+            "right_center_fraction": 0.600959375,
+            "local_acceptance": 0.433068325,
+            "shift_acceptance": 0.03703
+          },
+          {
+            "start": 1,
+            "energy": 1.2284512466009814,
+            "tau_energy": 57.72861056222094,
+            "right_center_fraction": 0.203965625,
+            "local_acceptance": 0.4330771625,
+            "shift_acceptance": 0.0362875
+          },
+          {
+            "start": -1,
+            "energy": 1.2429692982195037,
+            "tau_energy": 103.06386630544067,
+            "right_center_fraction": 0.47775,
+            "local_acceptance": 0.43309765,
+            "shift_acceptance": 0.03588
+          },
+          {
+            "start": 1,
+            "energy": 1.2287183676891629,
+            "tau_energy": 132.85787752299646,
+            "right_center_fraction": 0.48279375,
+            "local_acceptance": 0.433156955,
+            "shift_acceptance": 0.035975
+          },
+          {
+            "start": -1,
+            "energy": 1.23743190036035,
+            "tau_energy": 67.96315648868993,
+            "right_center_fraction": 0.536353125,
+            "local_acceptance": 0.4330565825,
+            "shift_acceptance": 0.036115
+          },
+          {
+            "start": 1,
+            "energy": 1.2235412734291435,
+            "tau_energy": 127.18221955467172,
+            "right_center_fraction": 0.357509375,
+            "local_acceptance": 0.43311093,
+            "shift_acceptance": 0.0357525
+          }
+        ]
+      }
+    },
+    {
+      "n": 1600,
+      "dtau": 0.025,
+      "transfer_energy": 1.2350685316905543,
+      "transfer_grid_difference": 1.3322676295501878e-15,
+      "local": {
+        "energy": 1.239816357314881,
+        "se": 0.011405320143236083,
+        "tau_energy": 470.00306071786076,
+        "chains": [
+          {
+            "start": -1,
+            "energy": 1.279766722243714,
+            "tau_energy": 447.62982377201786,
+            "right_center_fraction": 0.0,
+            "local_acceptance": 0.4335293859375,
+            "shift_acceptance": 0.0
+          },
+          {
+            "start": 1,
+            "energy": 1.2371545455449307,
+            "tau_energy": 403.8252265982055,
+            "right_center_fraction": 0.96268125,
+            "local_acceptance": 0.4335226484375,
+            "shift_acceptance": 0.0
+          },
+          {
+            "start": -1,
+            "energy": 1.255841512494892,
+            "tau_energy": 623.0887236968758,
+            "right_center_fraction": 0.0,
+            "local_acceptance": 0.4335366296875,
+            "shift_acceptance": 0.0
+          },
+          {
+            "start": 1,
+            "energy": 1.2616544411006365,
+            "tau_energy": 400.1775923067653,
+            "right_center_fraction": 1.0,
+            "local_acceptance": 0.433527715625,
+            "shift_acceptance": 0.0
+          },
+          {
+            "start": -1,
+            "energy": 1.201878851660867,
+            "tau_energy": 478.2713182012668,
+            "right_center_fraction": 0.0,
+            "local_acceptance": 0.43357845,
+            "shift_acceptance": 0.0
+          },
+          {
+            "start": 1,
+            "energy": 1.1947799303870048,
+            "tau_energy": 495.07420854492926,
+            "right_center_fraction": 1.0,
+            "local_acceptance": 0.4335644796875,
+            "shift_acceptance": 0.0
+          },
+          {
+            "start": -1,
+            "energy": 1.2168052905951074,
+            "tau_energy": 482.4061326356971,
+            "right_center_fraction": 0.0,
+            "local_acceptance": 0.4335379828125,
+            "shift_acceptance": 0.0
+          },
+          {
+            "start": 1,
+            "energy": 1.2706495644918963,
+            "tau_energy": 429.5514599871287,
+            "right_center_fraction": 1.0,
+            "local_acceptance": 0.43354738125,
+            "shift_acceptance": 0.0
+          }
+        ]
+      },
+      "shift": {
+        "energy": 1.2432220775379155,
+        "se": 0.007665631918484263,
+        "tau_energy": 171.4430835560126,
+        "chains": [
+          {
+            "start": -1,
+            "energy": 1.2416590185630372,
+            "tau_energy": 172.29491837652301,
+            "right_center_fraction": 0.865028125,
+            "local_acceptance": 0.4335679140625,
+            "shift_acceptance": 0.0361275
+          },
+          {
+            "start": 1,
+            "energy": 1.2607100558162654,
+            "tau_energy": 137.0873240775671,
+            "right_center_fraction": 0.881025,
+            "local_acceptance": 0.433534059375,
+            "shift_acceptance": 0.0359175
+          },
+          {
+            "start": -1,
+            "energy": 1.2464069791510988,
+            "tau_energy": 77.77657681783454,
+            "right_center_fraction": 0.298875,
+            "local_acceptance": 0.433555853125,
+            "shift_acceptance": 0.0365775
+          },
+          {
+            "start": 1,
+            "energy": 1.2530506021222643,
+            "tau_energy": 138.53528851686875,
+            "right_center_fraction": 0.153434375,
+            "local_acceptance": 0.433549840625,
+            "shift_acceptance": 0.0371575
+          },
+          {
+            "start": -1,
+            "energy": 1.2713503729183793,
+            "tau_energy": 34.94593252697454,
+            "right_center_fraction": 0.470346875,
+            "local_acceptance": 0.43350105625,
+            "shift_acceptance": 0.037
+          },
+          {
+            "start": 1,
+            "energy": 1.2136989648041174,
+            "tau_energy": 445.91005732619686,
+            "right_center_fraction": 0.4938375,
+            "local_acceptance": 0.433552253125,
+            "shift_acceptance": 0.03649
+          },
+          {
+            "start": -1,
+            "energy": 1.2498649273768474,
+            "tau_energy": 98.31196833995959,
+            "right_center_fraction": 0.211075,
+            "local_acceptance": 0.433517746875,
+            "shift_acceptance": 0.03671
+          },
+          {
+            "start": 1,
+            "energy": 1.209035699551314,
+            "tau_energy": 266.6826024661764,
+            "right_center_fraction": 0.56015,
+            "local_acceptance": 0.433541640625,
+            "shift_acceptance": 0.0355575
+          }
+        ]
+      }
+    }
+  ],
+  "fits": {
+    "local": {
+      "linear": {
+        "coefficients": [
+          1.2361589092302956,
+          -0.9839420875747275
+        ],
+        "intercept_se": 0.002078159653277889,
+        "chi2": 3.1118567974347853,
+        "dof": 6,
+        "p": 0.7946823960585705
+      },
+      "fine_linear": {
+        "coefficients": [
+          1.2425688162798136,
+          -2.0765869272113004
+        ],
+        "intercept_se": 0.00526213904055597,
+        "chi2": 0.900170646102507,
+        "dof": 3,
+        "p": 0.8253866280088314
+      },
+      "quadratic": {
+        "coefficients": [
+          1.2367569994388845,
+          -1.0339220026621132,
+          0.6635085223797856
+        ],
+        "intercept_se": 0.0030529460029556635,
+        "chi2": 3.0403391880719757,
+        "dof": 5,
+        "p": 0.6937666058019
+      }
+    },
+    "shift": {
+      "linear": {
+        "coefficients": [
+          1.2338265733039147,
+          -0.9329896965142864
+        ],
+        "intercept_se": 0.001003457608077775,
+        "chi2": 5.784847118561665,
+        "dof": 6,
+        "p": 0.44771823816664647
+      },
+      "fine_linear": {
+        "coefficients": [
+          1.2354583088914954,
+          -1.2594165010707827
+        ],
+        "intercept_se": 0.002438423551390475,
+        "chi2": 4.485733318374893,
+        "dof": 3,
+        "p": 0.21356637842146667
+      },
+      "quadratic": {
+        "coefficients": [
+          1.234188600385218,
+          -0.9702409296732508,
+          0.5249481307893198
+        ],
+        "intercept_se": 0.0014987285676373269,
+        "chi2": 5.6790875588896785,
+        "dof": 5,
+        "p": 0.33870752155908834
+      }
+    }
+  }
+}
