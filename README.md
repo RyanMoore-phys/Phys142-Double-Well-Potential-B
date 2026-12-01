@@ -18,7 +18,7 @@ Closed imaginary-time paths are sampled with Metropolis Monte Carlo. The saved n
 | [`double_well_mcmc.ipynb`](double_well_mcmc.ipynb) | Complete implementation, saved production outputs, figures, statistical analysis, and discussion |
 | [`validate_project.py`](validate_project.py) | Fast deterministic and short-run implementation checks; it does not reproduce the production statistics |
 | [`requirements.txt`](requirements.txt) | Minimum compatible Python package versions |
-| [`Quantum_Tunneling_in_a_Double_Well_Potential_Using_Path_Integral_Monte_Carlo.pdf`](Quantum_Tunneling_in_a_Double_Well_Potential_Using_Path_Integral_Monte_Carlo.pdf) | Project report |
+| [`Quantum_Tunneling_in_a_Double_Well_Potential_Using_Path_Integral_Monte_Carlo.pdf`](Quantum_Tunneling_in_a_Double_Well_Potential_Using_Path_Integral_Monte_Carlo.pdf) | Final report. The main text occupies pages 1–4. Figure 2 on page 2 compares both energy scans. |
 | [`PHYS142_Double_Well_Overleaf.zip`](PHYS142_Double_Well_Overleaf.zip) | LaTeX source and report figures corresponding to the PDF |
 | [`PHYS142_Double_Well_Presentation_Final.pptx`](PHYS142_Double_Well_Presentation_Final.pptx) | 16-slide presentation with the matched scan and speaking notes |
 | [`PHYS142_Double_Well_Presentation_Final.pdf`](PHYS142_Double_Well_Presentation_Final.pdf) | Slide-only presentation PDF |
@@ -71,7 +71,7 @@ The extrapolated energy at finite $\beta$ estimates the continuum **thermal** en
 
 ## Extension after presentation feedback
 
-The instructor asked how the slide 7 energy scan would look with whole-path translations and whether finer grids would support the linear extrapolation. We kept the original local-only results and ran a separate matched comparison at exactly $\beta=40$ using $N=160,200,267,400,571,800,1000,1600$ and $\delta\tau=40/N$. Each scheme used eight independently seeded chains per spacing, four started in each well, 400,000 sweeps per chain, and 20% burn-in. Energy errors use the standard error across the eight chain means.
+The original slide 7 used local moves alone. Figure 2 of the report and slide 7 of the final deck show the matched comparison. The instructor asked how the original energy scan would look with whole-path translations and whether finer grids would support the linear extrapolation. We kept the original local-only results and ran a separate matched comparison at exactly $\beta=40$ using $N=160,200,267,400,571,800,1000,1600$ and $\delta\tau=40/N$. Each scheme used eight independently seeded chains per spacing, four started in each well, 400,000 sweeps per chain, and 20% burn-in. Energy errors use the standard error across the eight chain means.
 
 Both schemes target the same equilibrium energy for the primitive action. The figure shows the two MCMC scans and a deterministic energy from the transfer-matrix marginal at each spacing. We compared a linear fit in $u=\delta\tau^2$, a linear fit restricted to $\delta\tau\le0.1$, and a quadratic fit in $u$.
 
@@ -82,6 +82,8 @@ Both schemes target the same equilibrium energy for the primitive action. The fi
 | Quadratic in $u$, all eight spacings | 1.23676 ± 0.00305 | 1.23419 ± 0.00150 |
 
 At each spacing the methods agree within 1.14 combined standard errors. Local + shift had smaller estimated energy errors at all eight spacings. At the finest spacing, the mean estimated energy autocorrelation fell from 470 to 171 sweeps. The MCMC uncertainties are too large to resolve curvature. In the deterministic data, the largest residual relative to an unweighted straight line fell from about 0.00096 across the full range to 0.000031 across the fine subset. The fine-subset deterministic intercept was 1.23571, consistent with the spectral thermal energy of 1.2357. Fit uncertainties quantify the sampling errors propagated through each fit and leave residual equilibration and model bias unaccounted for.
+
+A full seeded replay of all 128 matched-scan chains reproduced the archived energy means and standard errors to within $10^{-14}$. Recomputing both panels from the saved chain summaries confirmed the plotted points and error bars. A separate spatial grid reproduced all eight transfer-matrix energies to within $10^{-10}$. The replay checks reproducibility with the recorded seeds. The transfer matrix supplies the independent equilibrium comparison.
 
 Replot the saved data or repeat the scan with the existing Python installation:
 
