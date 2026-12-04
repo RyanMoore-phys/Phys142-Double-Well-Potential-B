@@ -20,8 +20,7 @@ Closed imaginary-time paths are sampled with Metropolis Monte Carlo. The saved n
 | [`requirements.txt`](requirements.txt) | Minimum compatible Python package versions |
 | [`Quantum_Tunneling_in_a_Double_Well_Potential_Using_Path_Integral_Monte_Carlo.pdf`](Quantum_Tunneling_in_a_Double_Well_Potential_Using_Path_Integral_Monte_Carlo.pdf) | Final report. The main text occupies pages 1–4. Figure 2 on page 2 compares both energy scans. |
 | [`PHYS142_Double_Well_Overleaf.zip`](PHYS142_Double_Well_Overleaf.zip) | LaTeX source and report figures corresponding to the PDF |
-| [`PHYS142_Double_Well_Presentation_Final.pptx`](PHYS142_Double_Well_Presentation_Final.pptx) | 16-slide presentation with the matched scan and speaking notes |
-| [`PHYS142_Double_Well_Presentation_Final.pdf`](PHYS142_Double_Well_Presentation_Final.pdf) | Slide-only presentation PDF |
+| [`PHYS142_Double_Well_Presentation_Revised.pdf`](PHYS142_Double_Well_Presentation_Revised.pdf) | Presentation slides with the original five-spacing energy scan on slide 7 |
 | [`energy_scan.py`](energy_scan.py), [`energy_scan_results.json`](energy_scan_results.json) | Matched $\beta=40$ scan and recorded chain statistics, transfer-matrix energies, and fits |
 | [`plot_energy_scan.py`](plot_energy_scan.py), [`energy_scan_matched.png`](energy_scan_matched.png) | Figure generation and comparison plot |
 
@@ -71,7 +70,7 @@ The extrapolated energy at finite $\beta$ estimates the continuum **thermal** en
 
 ## Extension after presentation feedback
 
-The original slide 7 used local moves alone. Figure 2 of the report and slide 7 of the final deck show the matched comparison. The instructor asked how the original energy scan would look with whole-path translations and whether finer grids would support the linear extrapolation. We kept the original local-only results and ran a separate matched comparison at exactly $\beta=40$ using $N=160,200,267,400,571,800,1000,1600$ and $\delta\tau=40/N$. Each scheme used eight independently seeded chains per spacing, four started in each well, 400,000 sweeps per chain, and 20% burn-in. Energy errors use the standard error across the eight chain means.
+Slide 7 shows the original energy scan using local moves alone. Figure 2 of the report shows the follow-up comparison. The instructor asked how the original energy scan would look with whole-path translations and whether finer grids would support the linear extrapolation. We kept the original local-only results and ran a separate matched comparison at exactly $\beta=40$ using $N=160,200,267,400,571,800,1000,1600$ and $\delta\tau=40/N$. Each scheme used eight independently seeded chains per spacing, four started in each well, 400,000 sweeps per chain, and 20% burn-in. Energy errors use the standard error across the eight chain means.
 
 Both schemes target the same equilibrium energy for the primitive action. The figure shows the two MCMC scans and a deterministic energy from the transfer-matrix marginal at each spacing. We compared a linear fit in $u=\delta\tau^2$, a linear fit restricted to $\delta\tau\le0.1$, and a quadratic fit in $u$.
 
